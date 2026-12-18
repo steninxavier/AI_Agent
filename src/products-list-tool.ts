@@ -1,5 +1,6 @@
 import axios from "axios";
-export const productsListTool = async () => {
+import type { Product } from "./types/interfaces.ts";
+export const productsListTool = async (): Promise<Product[]> => {
   const response = await axios.get("https://fakestoreapi.com/products");
   return response.data;
 };
