@@ -6,7 +6,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "dev": "tsx watch src/index.ts"
+    "dev": "tsx watch langchain/index.ts"
   },
   "keywords": [],
   "type": "module",
@@ -16,8 +16,11 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
+    "@langchain/core": "^1.5.6",
+    "@langchain/openai": "^1.9.0",
     "axios": "^1.22.0",
     "dotenv": "^18.0.10",
+    "langchain": "^1.6.12",
     "openai": "^7.76.0"
   }
 }
