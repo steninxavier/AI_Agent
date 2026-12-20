@@ -51,7 +51,7 @@ const stockTool: OpenAI.Responses.Tool = {
 const input: OpenAI.Responses.ResponseInput = [
   { role: "user", content: query },
 ];
-async function runTool(call: any) {
+async function runTool(call: OpenAI.Responses.ResponseFunctionToolCall) {
   if (call.name === "products_list") {
     const productsList = await productsListTool();
     return productsList;
@@ -76,6 +76,7 @@ async function runAgent() {
     });
     // check if the model wants to call tools
     const call = response.output.find((item) => item.type === "function_call");
+    console.log(call);
     if (!call) {
       // if the model does not want to call tools, return the output text
       return response.output_text;
