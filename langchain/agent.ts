@@ -2,10 +2,11 @@ import { createAgent } from "langchain";
 import { AIMessage } from "@langchain/core/messages";
 import { productsListTool, productsStockTool } from "./tools.ts";
 import dotenv from "dotenv";
+import { policyTool } from "./policy-tool.ts";
 dotenv.config();
 const agent = createAgent({
   model: "gpt-4.1-mini",
-  tools: [productsListTool, productsStockTool],
+  tools: [productsListTool, productsStockTool, policyTool],
   systemPrompt:
     "You are a helpful assistant that helps users with their questions and provides accurate information about Kaufen Waren.",
 });

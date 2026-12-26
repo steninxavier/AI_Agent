@@ -1,6 +1,6 @@
 import { collectionName, createEmbeddings, qdrantClient } from "./shared.ts";
 
-async function findResults(query: string) {
+export async function findPolies(query: string) {
   const [vector] = await createEmbeddings([query]);
   if (!vector) {
     throw new Error("Failed to create a query embedding.");
@@ -12,6 +12,3 @@ async function findResults(query: string) {
   });
   return response.points.map((item) => item.payload);
 }
-console.log(
-  await findResults("how much money should i spend to get a product at home?"),
-);
