@@ -15,12 +15,12 @@ export interface Policies {
 export const policies = [
   {
     id: "646592dd-cbb9-45ea-97d9-1dea1f1fd426",
-    path: "./knowledge=base/payment-policies.md",
+    path: "./knowledge-base/payment-policies.md",
     name: "Payment Policies",
   },
   {
     id: "7838aaa9-9072-4a4c-a554-eb780e7bbc5a",
-    path: "./knowledge=base/delivery-policies.md",
+    path: "./knowledge-base/delivery-policies.md",
     name: "Delivery Policies",
   },
 ];

@@ -18,7 +18,7 @@ const result = await agent.invoke(
     messages: [{ role: "user", content: question }],
   },
   {
-    recursionLimit: 10,
+    recursionLimit: 20,
   },
 );
 for (const message of result.messages) {
