@@ -54,7 +54,7 @@ The €75.00 threshold is calculated after product discounts have been applied. 
 
 For example:
 
-- A €80.00 eligible order delivered in Germany qualifies for free standard delivery.
+- A €80.00 eligible order delivered in all locations qualifies for free standard delivery.
 - A €80.00 eligible order reduced to €72.00 by a discount does not qualify for free standard delivery.
 - An order delivered to Austria does not qualify for the German free-delivery offer.
   Express delivery is not included in the free standard delivery offer.
